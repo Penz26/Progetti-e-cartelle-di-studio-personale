@@ -52,6 +52,7 @@ IO thread: yes
 Backup: yes
 Async IO: native
 
+Reimpostare il boot order mettendo il disco di sistema come primo nell'ordine di avvio
 Riattaccare il disco, riavviare e vedere se funziona
 
 ---
@@ -85,3 +86,11 @@ net user <NOME_UTENTE> <PASSWORD>
 Licenza datacenter
 riempire i core del server
 massimo licenza datacenter 32core
+
+---
+Su windows server ci possono essere solamente 2 utenti administrator collegati allo stesso tempo. 
+Se se ne deve collegare un terzo possiamo:
+- disconettere uno dei 2 utenti precedentemente collegati (chiede conferma all'utente da disconnettere)
+- ottenere delle CAL per permettere la connessione di più di 2 utenti al momento
+
+Se un server window fa da controller di dominio alla fase di login uscirebbero TUTTI gli utenti di dominio, questa cosa si può disabilitare facendone vedere solo 1
