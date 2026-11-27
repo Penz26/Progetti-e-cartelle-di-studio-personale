@@ -163,3 +163,24 @@ Da non confondere con systemd user
 Per vedere quelli dello user mettiamo `systemctl --user status nomeservizio`
 
 `/etc/systemd/logind.conf` ci sono tutte le impostazioni per il login e ACPI (gestice )
+
+---
+# Aggiornamento Grub
+
+```bash
+update-grub
+```
+
+# Installazione Grub
+
+```bash
+sudo grub-install /dev/vda       #GRUB su BIOS + MBR
+
+sudo grub-install --target x86_64-efi --efi-directory /boot/efi/ --bootloader-id=GRUB         #GRUB su UEFI
+```
+
+---
+
+# Configurazione di EFI
+
+`/sys/firmware/efi`
