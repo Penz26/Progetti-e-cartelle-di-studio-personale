@@ -319,7 +319,7 @@ sudo systemctl reload apache2
 
 # ==***15/07/2026***==
 
->Studiato come implementare Ansible con Netbox e Proxmox [[Automazione Netbox ---> Proxmox via Ansible]]
+>Studiato come implementare Ansible con Netbox e Proxmox [[Automazione Netbox-Proxmox via Ansible]]
 
 >Creata documentazione a riguardo, continuata implementazione con gli appunti.
 
