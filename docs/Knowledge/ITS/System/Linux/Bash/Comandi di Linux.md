@@ -54,6 +54,7 @@ rm # cancella un file o una directory
 
 cp # copia un file da un posto a un altro
     -r #copia in modo ricorsivo il contenuto di un' intera directory
+    -a #archive mantiene i comando 
 
 cd ~  #sposta alla home directory, 
 #Home directory = directory dove ci sono i propri file personali, è anche la directory da dove si inizia
